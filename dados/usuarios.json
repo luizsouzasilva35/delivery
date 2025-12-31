@@ -1,0 +1,30 @@
+{
+    "1767184976": {
+        "id": 1767184976,
+        "nome": "Administrador",
+        "login": "admin",
+        "senha": "$2y$10$gstJ4zcUl7vryIc5sYLluexdiscKbWL1cKRa.jZOIlKU9E8wiE4Hy",
+        "cargo": "admin"
+    },
+    "1767187901": {
+        "id": 1767187901,
+        "nome": "Motoboy",
+        "login": "moto",
+        "senha": "$2y$10$mOQ12cXyccLsYjFduRNgKed9a1lCaAVwj8adTyOFK6sCvfIzyclye",
+        "cargo": "funcionario"
+    },
+    "1767199621": {
+        "id": 1767199621,
+        "nome": "Cozinha",
+        "login": "cozinha",
+        "senha": "$2y$10$2uw\/AtPVnVuzC3KLh5Iqw.b.XEORgPKqnrmfqiSFv6\/GUxuqiNv5S",
+        "cargo": "funcionario"
+    },
+    "1767199641": {
+        "id": 1767199641,
+        "nome": "Caixa",
+        "login": "caixa",
+        "senha": "$2y$10$byBqVpSoNIp9NG4KdyCexuogM9nr4UqVodVXEL57xhpNX08SPCEi2",
+        "cargo": "funcionario"
+    }
+}

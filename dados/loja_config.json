@@ -1,0 +1,14 @@
+{
+    "nome": "Minha Lanchonete",
+    "whatsapp": "73991523632",
+    "cor_tema": "#000000",
+    "cor_fundo": "#ff0000",
+    "cor_texto": "#732121",
+    "fundo_img": "",
+    "banners": [
+        "uploads\/banner_1767187939_0.webp"
+    ],
+    "status": "aberto",
+    "aviso": "Estamos fechados no momento. <br>Nosso hor\u00e1rio de funcionamento \u00e9 das 18h \u00e1s 22h",
+    "rodape": "Minha Lanchonete \u00a9 2025 - Todos os direitos reservados.<br>Deus \u00e9 Fiel"
+}

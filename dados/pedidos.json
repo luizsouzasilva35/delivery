@@ -1,0 +1,144 @@
+[
+    {
+        "id": 106,
+        "data": "31\/12\/2025 14:08",
+        "status": "Pendente",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991 - Bairro: Centro",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "Coca-Cola 1L",
+                "qtd": 1,
+                "preco": 12
+            }
+        ],
+        "taxa": 15,
+        "total": 27
+    },
+    {
+        "id": 105,
+        "data": "31\/12\/2025 14:07",
+        "status": "Pendente",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991 - Bairro: Centro",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "X-Bacon",
+                "qtd": 1,
+                "preco": 25
+            }
+        ],
+        "taxa": 15,
+        "total": 40
+    },
+    {
+        "id": 104,
+        "data": "31\/12\/2025 10:02",
+        "status": "Entregue",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991 - Bairro: Centro",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "X-Bacon",
+                "qtd": 2,
+                "preco": 25
+            }
+        ],
+        "taxa": 15,
+        "total": 65
+    },
+    {
+        "id": 103,
+        "data": "30\/12\/2025 09:15",
+        "status": "Entregue",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991 - Bairro: Zona Norte",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "Coca-Cola 1L",
+                "qtd": 8,
+                "preco": 12
+            }
+        ],
+        "taxa": 10,
+        "total": 106
+    },
+    {
+        "id": 102,
+        "data": "30\/12\/2025 09:15",
+        "status": "Entregue",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991 - Bairro: Zona Norte",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "Coca-Cola 1L",
+                "qtd": 2,
+                "preco": 12
+            }
+        ],
+        "taxa": 10,
+        "total": 34
+    },
+    {
+        "id": 101,
+        "data": "29\/12\/2025 13:31",
+        "status": "Entregue",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": "ezrgtdf - Bairro: Centro",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "Hamburger",
+                "qtd": 1,
+                "preco": 100
+            }
+        ],
+        "taxa": 15,
+        "total": 115
+    },
+    {
+        "id": 100,
+        "data": "29\/12\/2025 13:26",
+        "status": "Entregue",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "5573991523632",
+        "endereco": "Ponto de refer\u00eancia: 59991",
+        "pagamento": "Pix",
+        "itens": [
+            {
+                "nome": "Coca-Cola 1L",
+                "qtd": 1,
+                "preco": 12
+            }
+        ],
+        "total": 12
+    },
+    {
+        "id": 8,
+        "data": "31\/12\/2025 14:10",
+        "cliente": "Luiz Souza Da Silva",
+        "telefone": "73991523632",
+        "endereco": null,
+        "pagamento": "Pix",
+        "status": "Pendente",
+        "itens": [
+            {
+                "nome": "Coca-Cola 1L",
+                "quantidade": 2,
+                "preco": 12
+            }
+        ],
+        "total": 24
+    }
+]

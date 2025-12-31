@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1767025846,
+        "nome": "Centro",
+        "taxa": 15
+    },
+    {
+        "id": 1767025859,
+        "nome": "Zona Norte",
+        "taxa": 10
+    },
+    {
+        "id": 1767025870,
+        "nome": "Zona Sul",
+        "taxa": 20
+    }
+]

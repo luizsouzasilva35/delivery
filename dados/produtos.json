@@ -1,0 +1,39 @@
+{
+    "1": {
+        "id": "1",
+        "nome": "X-Bacon",
+        "preco": 25,
+        "categoria": "",
+        "estoque": 7,
+        "img": "\ud83e\udd53"
+    },
+    "2": {
+        "id": "2",
+        "nome": "Coca-Cola 1L",
+        "preco": 12,
+        "categoria": "",
+        "estoque": 9,
+        "img": "\ud83e\udd64"
+    },
+    "1765757662": {
+        "id": 1765757662,
+        "nome": "Batata ",
+        "preco": 35,
+        "img": "\ud83c\udf5f",
+        "estoque": 10
+    },
+    "1765764160": {
+        "id": "1765764160",
+        "nome": "X-Egg",
+        "preco": 26,
+        "img": "\ud83e\udd5a",
+        "estoque": 10
+    },
+    "1765818075": {
+        "id": 1765818075,
+        "nome": "Hamburger",
+        "preco": 100,
+        "img": "uploads\/prod_1765818075_1765818075.webp",
+        "estoque": 10
+    }
+}
